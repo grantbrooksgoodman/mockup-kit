@@ -45,7 +45,7 @@ MockupKit automatically detects the screen region within a device frame image by
 
 | Platform | Minimum Version |
 | --- | --- |
-| iOS | 18.0 |
+| iOS | 26.0 |
 
 ---
 
