@@ -19,7 +19,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/grantbrooksgoodman/component-kit",
-            branch: "main"
+            exact: "6.0.0"
         ),
     ],
     targets: [
